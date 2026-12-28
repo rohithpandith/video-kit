@@ -28,7 +28,7 @@ const beats: Beat[] = [
   {
     frames: 84, line: "Rice, dal, oil and soap", push: 0.02,
     body: (<><SoftBackground /><Headline>Lata's bill</Headline>
-      <BillCard title="MOHAN STORES" start={4} rowEvery={14} stamp="PAID" y={900}
+      <BillCard title="MOHAN STORES" start={4} rowEvery={12} stamp="PAID" y={900}
         rows={[{ item: "Rice", qty: "5 kg", amount: 260 }, { item: "Toor dal", qty: "1 kg", amount: 160 }, { item: "Oil", qty: "1 L", amount: 145 }, { item: "Soap", qty: "4", amount: 120 }]} /></>),
   },
   {
