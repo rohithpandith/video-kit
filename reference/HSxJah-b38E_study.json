@@ -1,0 +1,36 @@
+{
+  "source": "https://youtube.com/shorts/HSxJah-b38E",
+  "note": "Measurements only. No frames, characters, logo or name are reused in the kit.",
+  "format": {"size": "1080x1920", "fps": 23.976, "duration_s": 99.0, "genre": "historical drama, narrated"},
+  "pacing": {
+    "shots": 49,
+    "shot_length_s": {"mean": 2.02, "median": 2.01, "min": 0.33, "max": 4.92},
+    "words_per_minute": 166,
+    "words_per_shot": 5.6,
+    "pauses_over_0_4s": 3,
+    "cuts_on_word_start_within_0_15s": "31 of 48"
+  },
+  "transitions": {
+    "hard_cut": 35,
+    "whip_or_blur_smear": 13,
+    "rule": "Most changes are hard cuts on the first word of a new phrase; a fast blurred smear (about 0.3 s) marks a jump of place or time."
+  },
+  "turn_taking": [
+    "Speaker close-up (face fills 60-80% of frame width) -> reaction close-up of the other character -> wide two-shot to re-establish place.",
+    "Crowd wide shots return every 10-15 s as a chorus beat.",
+    "Action beats use 2-3 quick shots of the same moment from different distances.",
+    "Each new character is introduced with a medium shot on the word that names them."
+  ],
+  "on_screen_text": {
+    "numbers": "none in this video (no counters, bills or charts)",
+    "captions": "1-3 words, changes with speech, bold rounded sans, warm yellow #EBB93B with dark drop shadow, centred at 78% of frame height",
+    "text_cards": "none"
+  },
+  "look": {"mean_value": 0.57, "mean_saturation": 0.48, "palette": "peach/apricot skies against blue-violet shadows"},
+  "kit_defaults_taken": {
+    "shot_seconds": 2.0,
+    "whip_share": 0.27,
+    "caption_words": [1, 3],
+    "caption_y": 0.78
+  }
+}
